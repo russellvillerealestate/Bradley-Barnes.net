@@ -6,7 +6,8 @@
   <title>Bradley Barnes | Russellville Real Estate &amp; Development</title>
   <meta name="description" content="Bradley Barnes with Live.Love.Arkansas. Real estate, property development, rentals, and business opportunities in Russellville and Arkansas’s River Valley.">
   <link rel="canonical" href="https://bradleybarnes.net/">
-  <meta name="theme-color" content="#102433">
+  <meta name="theme-color" content="#0b1016">
+  <meta name="color-scheme" content="dark">
   <meta name="robots" content="index, follow">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="en_US">
@@ -20,8 +21,8 @@
   <meta property="og:image:alt" content="Bradley Barnes at a desk with property plans">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
-  <link rel="stylesheet" href="/styles.css">
-  <script src="/site.js" defer></script>
+  <link rel="stylesheet" href="/styles.css?v=20261128-dark">
+  <script src="/site.js?v=20261128-dark" defer></script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -73,7 +74,7 @@
       <div class="identity">
         <a class="firm" href="https://www.livelovearkansas.homes/">Live.Love.Arkansas</a>
         <a class="agent" href="#home">Bradley Barnes</a>
-        <a class="office" href="tel:+14799670133">Brokerage office: <span class="phone-number">479-967-0133</span></a>
+        <a class="office" href="tel:+14799670133" aria-label="Call the brokerage office at 479-967-0133">Office: <span class="phone-number">479-967-0133</span></a>
       </div>
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" aria-label="Open or close navigation">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
@@ -94,15 +95,17 @@
         <div class="hero-copy">
           <p class="eyebrow">Russellville, Arkansas · River Valley</p>
           <h1 id="hero-title"><span>Real estate.</span><span>Development.</span><span><em>Opportunity.</em></span></h1>
-          <p class="intro">Helping people buy, sell, and see what a property can become. Local experience, a practical perspective, and a straightforward conversation.</p>
+          <p class="intro">Buy, sell, or explore what a property can become—with a practical, local perspective.</p>
           <div class="actions">
-            <a class="button" href="#contact">Talk with Bradley</a>
-            <a class="button secondary" href="#projects">Explore my projects</a>
+            <a class="button" href="sms:+14799707301">Text Bradley</a>
+            <a class="button secondary" href="#projects">View projects</a>
           </div>
           <p class="service-line">Homes &amp; land · Commercial property · Rentals</p>
         </div>
         <figure class="hero-visual">
-          <img src="/assets/bradley-barnes.webp" width="1448" height="1086" alt="Bradley Barnes at a desk with property plans" fetchpriority="high">
+          <div class="hero-photo">
+            <img src="/assets/bradley-barnes.webp" width="1448" height="1086" alt="Bradley Barnes at a desk with property plans" fetchpriority="high">
+          </div>
           <figcaption class="hero-caption">
             <strong>Good possibilities start with a conversation.</strong>
             <span>Property, projects, and the next practical step.</span>
@@ -171,7 +174,10 @@
         </div>
         <div class="project-grid">
           <article class="project">
-            <img class="project-photo" src="/assets/adventure-rv-park.webp" srcset="/assets/adventure-rv-park-small.webp 640w, /assets/adventure-rv-park.webp 1200w" sizes="(max-width: 560px) calc(100vw - 40px), (max-width: 800px) 48vw, 33vw" width="1200" height="900" alt="A motorhome and pickup parked beneath trees at Adventure RV Park" loading="lazy" decoding="async">
+            <picture class="project-media">
+              <source media="(max-width: 560px)" srcset="/assets/adventure-rv-park-small.webp 640w, /assets/adventure-rv-park-mobile.webp 960w" sizes="calc(100vw - 40px)">
+              <img class="project-photo" src="/assets/adventure-rv-park.webp" srcset="/assets/adventure-rv-park-small.webp 640w, /assets/adventure-rv-park.webp 1200w" sizes="(max-width: 560px) calc(100vw - 40px), (max-width: 900px) 48vw, 33vw" width="1200" height="900" alt="A motorhome and pickup parked beneath trees at Adventure RV Park" loading="lazy" decoding="async">
+            </picture>
             <div class="project-body">
               <p class="project-label">Hospitality · Atkins, Arkansas</p>
               <h3>Adventure RV Park</h3>
@@ -180,7 +186,10 @@
             </div>
           </article>
           <article class="project">
-            <img class="project-photo" src="/assets/east-main-retail.webp" srcset="/assets/east-main-retail-small.webp 640w, /assets/east-main-retail.webp 1200w" sizes="(max-width: 560px) calc(100vw - 40px), (max-width: 800px) 48vw, 33vw" width="1200" height="667" alt="Retail storefronts along East Main Street, including the center containing Bradley’s commercial unit" loading="lazy" decoding="async">
+            <picture class="project-media">
+              <source media="(max-width: 560px)" srcset="/assets/east-main-retail-small.webp 640w, /assets/east-main-retail-mobile.webp 960w" sizes="calc(100vw - 40px)">
+              <img class="project-photo" src="/assets/east-main-retail.webp" srcset="/assets/east-main-retail-small.webp 640w, /assets/east-main-retail.webp 1200w" sizes="(max-width: 560px) calc(100vw - 40px), (max-width: 900px) 48vw, 33vw" width="1200" height="667" alt="Retail storefronts along East Main Street, including the center containing Bradley’s commercial unit" loading="lazy" decoding="async">
+            </picture>
             <div class="project-body">
               <p class="project-label">Commercial property · Russellville</p>
               <h3>East Main retail</h3>
@@ -190,7 +199,10 @@
             </div>
           </article>
           <article class="project">
-            <img class="project-photo" src="/assets/east-main-food-truck-lot.webp" srcset="/assets/east-main-food-truck-lot-small.webp 640w, /assets/east-main-food-truck-lot.webp 1200w" sizes="(max-width: 560px) calc(100vw - 40px), (max-width: 800px) 48vw, 33vw" width="1200" height="675" alt="Food trucks and customer parking at Bradley’s East Main food-truck lot in Russellville" loading="lazy" decoding="async">
+            <picture class="project-media">
+              <source media="(max-width: 560px)" srcset="/assets/east-main-food-truck-lot-small.webp 640w, /assets/east-main-food-truck-lot-mobile.webp 960w" sizes="calc(100vw - 40px)">
+              <img class="project-photo" src="/assets/east-main-food-truck-lot.webp" srcset="/assets/east-main-food-truck-lot-small.webp 640w, /assets/east-main-food-truck-lot.webp 1200w" sizes="(max-width: 560px) calc(100vw - 40px), (max-width: 900px) 48vw, 33vw" width="1200" height="675" alt="Food trucks and customer parking at Bradley’s East Main food-truck lot in Russellville" loading="lazy" decoding="async">
+            </picture>
             <div class="project-body">
               <p class="project-label">Land &amp; local business · Russellville</p>
               <h3>Space for small business</h3>

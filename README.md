@@ -5,12 +5,14 @@ Static personal website for Bradley Barnes, with real estate brokerage affiliati
 ## Files
 
 - `index.html`: page content, contact links, and structured search data.
-- `styles.css`: responsive layout, keyboard focus, mobile contact bar, and reduced-motion styles.
+- `styles.css`: dark navy and charcoal theme, responsive layout, keyboard focus, mobile contact bar, and reduced-motion styles.
 - `site.js`: progressively enhanced mobile navigation and copyright year.
 - `assets/`: optimized copies of the supplied portrait and property photographs.
 - `robots.txt` and `sitemap.xml`: search-engine discovery.
 
 There is no dependency installation or build step. Contact links open the visitor's calling, messaging, or email application. No contact submissions, third-party analytics, or cookies are stored by this site.
+
+The phone layout uses a compact portrait, side-by-side introductory actions, an overlay navigation menu, and a fixed contact bar with device safe-area spacing. Project photographs have 640- and 960-pixel mobile versions; larger screens retain the 1200-pixel originals. Printing uses a light background.
 
 ## Content and image sources
 

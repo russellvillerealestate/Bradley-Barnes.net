@@ -17,13 +17,16 @@
     navigation.addEventListener('click', (event) => {
       if (event.target.closest('a')) closeMenu();
     });
+    document.addEventListener('click', (event) => {
+      if (menuButton.getAttribute('aria-expanded') === 'true' && !navigation.contains(event.target) && !menuButton.contains(event.target)) closeMenu();
+    });
     document.addEventListener('keydown', (event) => {
       if (event.key === 'Escape' && menuButton.getAttribute('aria-expanded') === 'true') {
         closeMenu();
         menuButton.focus();
       }
     });
-    window.matchMedia('(min-width: 801px)').addEventListener('change', closeMenu);
+    window.matchMedia('(min-width: 901px)').addEventListener('change', closeMenu);
     document.documentElement.classList.add('js');
   }
   const year = document.getElementById('year');
