@@ -12,7 +12,7 @@ Static personal website for Bradley Barnes, with real estate brokerage affiliati
 
 There is no dependency installation or build step. Contact links open the visitor's calling, messaging, or email application. No contact submissions, third-party analytics, or cookies are stored by this site.
 
-The phone layout uses a frameless portrait, a pill-shaped primary action, an overlay navigation menu, and a floating rounded contact bar with device safe-area spacing. Sections share a continuous dark background; project photographs and contact rows sit directly on the page. Project photographs have 640- and 960-pixel mobile versions; larger screens retain the 1200-pixel originals. Printing uses a light background, and motion respects the visitor's reduced-motion preference.
+The portfolio uses a compact mobile-first layout, sans-serif typography, a near-black background, subtle gold accents, an unchanged rectangular portrait with 6-pixel corners, a service directory, a two-column mobile photo grid, and a floating contact bar. Knoxville and the warehouse are text-only until authentic photos are available. All three existing property photographs and responsive image variants are preserved; no AI-generated replacement images are used. Printing uses a light background, and motion respects the visitor's reduced-motion preference.
 
 ## Content and image sources
 
