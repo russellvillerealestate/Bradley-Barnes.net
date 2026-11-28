@@ -12,7 +12,7 @@ Static personal website for Bradley Barnes, with real estate brokerage affiliati
 
 There is no dependency installation or build step. Contact links open the visitor's calling, messaging, or email application. No contact submissions, third-party analytics, or cookies are stored by this site.
 
-The phone layout uses a compact portrait, side-by-side introductory actions, an overlay navigation menu, and a fixed contact bar with device safe-area spacing. Project photographs have 640- and 960-pixel mobile versions; larger screens retain the 1200-pixel originals. Printing uses a light background.
+The phone layout uses a frameless portrait, a pill-shaped primary action, an overlay navigation menu, and a floating rounded contact bar with device safe-area spacing. Sections share a continuous dark background; project photographs and contact rows sit directly on the page. Project photographs have 640- and 960-pixel mobile versions; larger screens retain the 1200-pixel originals. Printing uses a light background, and motion respects the visitor's reduced-motion preference.
 
 ## Content and image sources
 
