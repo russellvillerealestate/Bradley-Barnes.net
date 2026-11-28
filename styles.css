@@ -81,7 +81,7 @@ p { max-width: 66ch; }
 .intro { max-width: 47ch; margin-top: 28px; color: #c3cdd4; font-size: 1.125rem; line-height: 1.7; }
 .hero .actions { margin-top: 31px; gap: 27px; align-items: center; }
 .hero-visual { align-self: stretch; display: flex; flex-direction: column; }
-.hero-photo { position: relative; min-height: 400px; flex: 1; overflow: hidden; border-radius: 0; }
+.hero-photo { position: relative; min-height: 400px; flex: 1; overflow: hidden; border-radius: 6px; }
 .hero-photo > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: left center; filter: brightness(.88); }
 .hero-photo::after { content: ""; position: absolute; inset: 0; pointer-events: none; background: linear-gradient(90deg, transparent 40%, rgba(11,16,22,.22)); }
 .hero-caption { padding: 23px 4px 0; color: #d6dfe3; }
