@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>River Valley property tools | Bradley Barnes · Live.Love.Arkansas</title>
+<meta name="description" content="Explore land in Pope and Johnson counties, price a driveway, estimate rental returns and plan a sale with Bradley Barnes in the Arkansas River Valley.">
+<meta name="theme-color" content="#0c0e11">
+<meta name="referrer" content="no-referrer">
+<link rel="canonical" href="https://bradleybarnes.net/tools/">
+<link rel="icon" href="/favicon.svg">
+<link rel="stylesheet" href="tools.css">
+<link rel="stylesheet" href="land.css">
+<script type="module" src="tools.js"></script>
+</head>
+<body>
+<header><div class="frame mast"><div class="identity"><a href="/">Bradley Barnes</a><a href="https://www.livelovearkansas.homes/">Live.Love.Arkansas</a><a class="phone-tiny" href="tel:+14799670133">Office 479-967-0133</a></div><div class="contacts"><a href="/">Home</a><a href="tel:+14799670133">Office 479-967-0133</a><a href="tel:+14799707301" class="outline">Call Bradley</a></div></div></header>
+<main class="frame">
+  <div class="hero"><div><p class="kicker">Russellville &nbsp; / &nbsp; Arkansas River Valley</p>
+  <h1>Property tools</h1>
+  <p>Check a parcel, run the numbers or plan your next move.</p></div>
+  <svg viewBox="0 0 428 157" id="contour" aria-hidden="true"></svg></div>
+  <label class="chooser">Choose a tool<select id="choose"></select></label>
+  <div class="workspace">
+    <nav id="menu" aria-label="Property tools"></nav>
+    <article><h2 id="heading" tabindex="-1"></h2><p id="desc"></p><div id="inputs"></div>
+    <noscript>These tools need JavaScript. You can also <a href="tel:+14799707301">call Bradley at 479-970-7301</a>.</noscript>
+    </article>
+    <aside><div class="paper"><div id="results" aria-live="polite"></div>
+    <div class="actions"><button id="request" class="gold" type="button">Request a review</button>
+    <button type="button" id="print">Print or save report</button></div></div>
+    <div class="byline"><strong>Bradley Barnes</strong>Real estate agent · Live.Love.Arkansas<br><a href="tel:+14799707301">479-970-7301</a></div></aside>
+  </div>
+  <section class="privacy"><details><summary>About results and privacy</summary>
+  <p>Calculators use your entries and run in this browser. Map lookups send locations to Arkansas and federal mapping services. Maps and calculations are preliminary. Verify site conditions, utility capacity, access, property lines, permissions and prices with the appropriate professionals.</p>
+  <p>A review request shares the contact information and details shown in the form with Bradley for follow-up. Automated tools may help prepare the research. Leave out private financial documents, account numbers and other sensitive details. Contact Bradley to update a request or stop follow-up.</p>
+  </details></section>
+</main>
+<footer><div class="frame"><div><a class="firm" href="https://www.livelovearkansas.homes/">Live.Love.Arkansas</a><p>Bradley Barnes · Real estate agent<br>Principal Broker · Tabatha Davis</p></div><p>2608 East Parkway Drive<br>Russellville, Arkansas 72802<br><a href="tel:+14799670133">Office 479-967-0133</a></p><p>Equal Housing Opportunity<br><a href="mailto:brad970@live.com">brad970@live.com</a></p></div></footer>
+<dialog id="dialog" aria-labelledby="contactTitle">
+<div class="modal"><button class="close" aria-label="Close" type="button">×</button>
+<p class="kicker">Live.Love.Arkansas</p><h2 id="contactTitle">Ask Bradley</h2>
+<form id="lead" method="dialog">
+<p id="context"></p>
+<label>Name<input name="name" required maxlength="70" autocomplete="name" pattern=".*\S.*"></label>
+<label>Email<input name="email" required type="email" maxlength="150" autocomplete="email"></label>
+<label id="propertyLabel"><span>Property or area</span><input name="property" maxlength="180" required placeholder="Address, parcel number or town"></label>
+<label>When are you hoping to act?<select name="when"><option>Exploring options</option><option>Within 30 days</option><option>1 to 3 months</option><option>3 to 6 months</option><option>Later this year</option></select></label>
+<label>What would you like to know? <span class="muted">(optional)</span><textarea name="message" rows="3" maxlength="540" placeholder="Please leave out sensitive details."></textarea></label>
+<label class="trap" aria-hidden="true">Leave blank<input tabindex="-1" autocomplete="off" name="website"></label>
+<div id="sharePanel"><label class="tick"><input type="checkbox" name="share"><span>Include my tool summary</span></label><pre id="shared"></pre></div>
+<label class="tick"><input type="checkbox" name="consent" required><span id="agree">Bradley may use my information to research this request and reply by email.</span></label>
+<p class="small" id="sendHelp"></p>
+<button class="gold" type="submit" id="submit"></button>
+</form><div id="notice" role="status"></div></div>
+</dialog>
+</body></html>

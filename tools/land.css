@@ -1,0 +1,40 @@
+.land-area{display:grid;grid-template-columns:minmax(0,1fr);gap:14px;min-width:0;container-type:inline-size;line-height:1.45;color:#eef1f4}
+.land-area *{box-sizing:border-box}
+.land-area label{display:grid;gap:6px;min-width:0;font-size:.9rem;font-weight:500;color:#dce3e8}
+.land-area input,.land-area select{margin:0;min-width:0;width:100%;height:46px;border:1px solid #454e59;background:#0f1319;color:#f5f7fa;border-radius:9px;padding:0 11px;font:inherit;font-size:1rem}
+.land-area select{appearance:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath stroke='%23c1cad2' stroke-width='1.8' fill='none' d='m3 6 5 5 5-5'/%3E%3C/svg%3E") no-repeat right 10px center/15px #0f1319;padding-right:30px;text-overflow:ellipsis}
+.land-area button{display:inline-flex;align-items:center;justify-content:center;gap:0;width:auto;font-family:inherit;font-size:.925rem;font-weight:550;line-height:1.2;color:#f1f5f7;background:#202933;border:1px solid #44505b;border-radius:9px;min-height:42px;padding:10px 13px;cursor:pointer}
+.land-area button:not(:disabled):hover{border-color:#efbf80}
+.land-area button:disabled{opacity:.55;cursor:default}
+.land-area :focus-visible{outline:3px solid #efbf80;outline-offset:2px}
+.land-area [data-lt=go],.land-area button[aria-pressed=true]{background:#efbf80;border-color:#efbf80;color:#17130e}
+.land-area [data-lt=go]{height:46px;padding-inline:20px}
+.land-area [data-lt=matches]{display:grid;gap:7px;max-height:240px;overflow:auto}
+.land-area [data-lt=matches] button{justify-content:flex-start;text-align:left;overflow-wrap:anywhere}
+.land-area [data-lt=status],.land-area [data-lt=estimate]{font-size:.94rem;color:#efc38d}
+.land-area [data-lt=location]{font-size:.94rem;overflow-wrap:anywhere;color:#d1dbe3}
+.land-area .lt-search,.land-area .lt-costs{display:grid;align-items:end;gap:12px;grid-template-columns:1fr 1fr}
+.land-area .lt-search{grid-template-columns:minmax(115px,.7fr) minmax(170px,1.45fr) auto}
+.land-area .lt-row{display:flex;gap:8px;flex-wrap:wrap}
+.land-area .lt-links{gap:12px 18px}
+.land-area .lt-links a{color:#efbf80;text-underline-offset:4px;text-decoration:underline;font-size:.9rem}
+.land-area .lt-caption{margin:0;color:#b5bec9;font-size:.9rem}
+.land-area [data-lt]:empty:not(input,select,[data-lt=map]){display:none}
+.land-area .lt-mapwrap{position:relative;isolation:isolate}
+.land-area .lt-map{position:relative;height:clamp(250px,65cqw,338px);border-radius:14px;overflow:hidden;touch-action:none;cursor:crosshair;user-select:none;-webkit-user-select:none;background-color:#212a32;background-image:linear-gradient(#36424e 1px,transparent 1px),linear-gradient(90deg,#36424e 1px,transparent 1px);background-size:36px 36px}
+.land-area .lt-map:focus-visible::after{content:'';position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:14px;height:14px;box-shadow:0 0 0 2px #222;border:2px solid #fff;border-radius:50%}
+.land-area .lt-map svg,.land-area .lt-tiles{position:absolute;inset:0;pointer-events:none;width:100%;height:100%;display:block}
+.land-area .lt-tiles img{position:absolute;max-width:none;max-height:none;border-radius:0;pointer-events:none}
+.land-area .lt-controls{position:absolute;top:8px;right:8px;display:grid;gap:4px}
+.land-area .lt-controls button{width:42px;padding:0;font-size:1.4rem}
+.land-area .lt-base{position:absolute;top:8px;left:8px}
+.land-area .lt-mapwrap>span{position:absolute;bottom:0;right:0;padding:4px 8px;font-size:.8rem;color:#f8fbff;background:#0d1118da;border-radius:8px 0;pointer-events:none}
+.land-area details{margin-top:3px;border-top:1px solid #36424e;padding-top:15px}
+.land-area details[open] summary,.land-area details p,.land-area .lt-costs{margin-bottom:12px}
+.land-area summary{cursor:pointer;font-size:1rem;font-weight:600}
+@container (max-width:430px){
+ .land-area .lt-search{grid-template-columns:1fr auto}
+ .land-area .lt-search>label:first-child{grid-column:1/-1}
+ .land-area .lt-row:not(.lt-links){display:grid;grid-template-columns:1fr 1fr}
+}
+@container (max-width:290px){.land-area .lt-costs{grid-template-columns:minmax(0,1fr)}}
